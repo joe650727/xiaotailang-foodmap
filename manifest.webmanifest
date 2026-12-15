@@ -1,16 +1,31 @@
 {
-  "name": "美食景點必買查詢",
-  "short_name": "美食必買",
+  "name": "GoBuy 美食景點必買",
+  "short_name": "GoBuy",
   "description": "台灣與日本的美食、景點、必買查詢，可依距離找附近的店。",
   "lang": "zh-Hant-TW",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#fef9e7",
-  "theme_color": "#0284c7",
+  "background_color": "#fff7e0",
+  "theme_color": "#1e4078",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
