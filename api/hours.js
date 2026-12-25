@@ -5,7 +5,8 @@ module.exports = async (req, res) => {
 
   // 只讓自己的網站呼叫，避免別人拿去用掉額度
   const ref = String(req.headers.referer || req.headers.origin || '');
-  if (ref && !/^https:\/\/xiaotailang-foodmap[\w-]*\.vercel\.app/.test(ref) && !/^http:\/\/localhost/.test(ref)) {
+  // 沒帶來源的查詢也要擋，否則任何人都能直接呼叫、用掉 Google 額度
+  if (!/^https:\/\/xiaotailang-foodmap\.vercel\.app(\/|$)/.test(ref) && !/^http:\/\/localhost(:\d+)?(\/|$)/.test(ref)) {
     return res.status(403).json({ error: 'forbidden' });
   }
 
